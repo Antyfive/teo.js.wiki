@@ -1,6 +1,6 @@
-In this section we will go through application's design.
+In this section we will go through main concepts of the single Teo.JS application.
 
-Here is a simple scheme to explain how to design your apps with Teo.JS:
+Here is a simple scheme to explain how to design your app with Teo.JS:
 ```
 apps/-|
       | app_name_dir/  |
