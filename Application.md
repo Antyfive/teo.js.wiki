@@ -21,14 +21,14 @@ app.js
 ```
 Teo.JS is built with **HMVC** pattern in mind. Each module has it's own, local MVC representation.
 
-## App Structure In Details
+## App Design In Details
 Let's take a detailed look with simple code snippets.
 ### Config
 Place your config files inside _config/_ directory.
 
 Teo.JS configs are built on the top of [node-config](https://github.com/lorenwest/node-config) module! Feel free to create  your own configuration files for different environments.
 
-#### Default config example
+##### Default Config Example
 ```javascript
 module.exports = {
     protocol: "http",
@@ -100,3 +100,8 @@ module.exports = {
     }
 };
 ```
+### Serving Of Static Files
+Teo.JS will handle static files for you. So, there is no need to add any special middleware for this.
+
+Place your static files, such as CSS, JavaScript files, images etc. inside _public/_ directory. 
+Path to static files is relative, and starts from _/public_.
