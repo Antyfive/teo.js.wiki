@@ -105,3 +105,10 @@ Teo.JS will handle static files for you. So, there is no need to add any special
 
 Place your static files, such as CSS, JavaScript files, images etc. inside _public/_ directory. 
 Path to static files is relative, and starts from _/public_.
+
+### Modules
+By default, all modules should be places inside _modules/_ directory.
+
+However, you can change this parameter if the app's configuration file. Just set in your configuration file `modulesDirName` property. 
+
+E.g. `modulesDirName: "myModules"`.
