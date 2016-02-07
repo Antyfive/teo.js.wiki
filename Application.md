@@ -109,6 +109,6 @@ Path to static files is relative, and starts from _/public_.
 ### Modules
 By default, all modules should be placed inside _modules/_ directory.
 
-However, you can change this parameter if the app's configuration file. Just set in your configuration file `modulesDirName` property. 
+However, you can change this parameter in the app's configuration file. Just set in your configuration file `modulesDirName` property. 
 
 E.g. `modulesDirName: "myModules"`.
