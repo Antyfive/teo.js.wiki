@@ -1,4 +1,4 @@
-In this section we will go through main concepts of the single Teo.JS application.
+In this section we will go through main concepts how to build your application using Teo.JS.
 
 Here is a simple scheme to explain how to design your app with Teo.JS:
 ```
