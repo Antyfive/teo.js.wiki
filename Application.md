@@ -55,7 +55,6 @@ module.exports = {
             waterlineAdapters: {
                 "default": require("sails-disk"),
                 disk: require("sails-disk")
-                //mysql: "sails-mysql"
             },
             connections: {
                 myLocalDisk: {
