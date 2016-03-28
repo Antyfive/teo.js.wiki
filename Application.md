@@ -39,7 +39,6 @@ module.exports = {
     modulesDirName: "modules",
     // this module namespace will be replaced with an empty string. I.e. "http://mysite.com/index" module will be available as "http://mysite.com/" instead.
     indexPageModuleName: "index",
-    dirsInModule: ["models", "controllers"], // app's directories to read and run files inside, on system start
     appFiles: ["app.js"],    // app's files to read and run automatically on system start (before any others)
     cluster: {
         enabled: false
@@ -68,7 +67,7 @@ module.exports = {
             }
         }
     },
-    templateSettings: {
+   templateSettings: {
         extension: "tpl",
         delimiters: "{{ }}",
         engine: "hogan",
