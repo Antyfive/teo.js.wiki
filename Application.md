@@ -104,4 +104,4 @@ Teo.JS will handle static files for you. So, there is no need to add any special
 Place your static files, such as CSS, JavaScript files, images etc. inside _public/_ directory. 
 Path to static files is relative, and starts from _/public_.
 
-E.g. `http://localhost:3000/public/myFolder/something.jpg`.
+E.g. `http://localhost:3000/public/myFolder/something`.
