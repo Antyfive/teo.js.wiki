@@ -28,7 +28,8 @@ Place your config files inside _config/_ directory.
 
 Teo.JS configs are built on the top of [node-config](https://github.com/lorenwest/node-config) module! Feel free to create  your own configuration files for different environments.
 
-##### Default Config Example
+##### Config Example
+Basically, all available options are listed in this example:
 ```javascript
 module.exports = {
     protocol: "http",
