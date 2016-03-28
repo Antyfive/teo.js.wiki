@@ -9,7 +9,7 @@ E.g. `modulesDirName: "myModules"`.
 Teo.JS has built-in *HMVC* support. Modules will be mounted and run automatically on the application start.
 Each module will have it's own URL prefix. So you don't need to care about special, and unique URL namespace.
 
-Imagine, that you have a module, which name is _users_. In this case it will have _users/_ namespace. 
+Imagine, that you have a module, which name is _users_. In this case it will have _**users/**_ namespace. 
 All your routes will be available through this namespace. E.g. _http://localhost:3000/users/_.
 
 ## Module file structure
