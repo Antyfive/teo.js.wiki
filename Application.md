@@ -1,6 +1,6 @@
 In this section we will go through main concepts how to build your application using Teo.JS.
 
-### Files structure
+## Application Structure
 ```
 apps/-|
       | app_name_dir/  |
