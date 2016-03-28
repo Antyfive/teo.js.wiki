@@ -43,31 +43,28 @@ module.exports = {
     cluster: {
         enabled: false
     },
+    // this particular DB configuration example was taken from https://github.com/Antyfive/teo-demo-app/blob/master/apps/demo/config/default.js
     db: {
-        enabled: false,
-        ormName: "waterline",
-        // teo.js orm adapter
-        adapterName: "teo.db.adapter.waterline",
-        // Build adapter config
+        enabled: true,
         adapterConfig: {
-            // each teo.js ORM can have each own adapters related to the particular third party ORM
-            adapters: {
-                // adapters should be installed as packages via npm
-                "default": "sails-disk",
-                disk: "sails-disk",
-                mysql: "sails-mysql"
+            //adapterName: "teo.db.adapter.waterline",  // example of the local adapter config
+            //adapterPath: "/absolute/path/to/adapter/directory",
+            //adapterPrefix: "teo.db.adapter.",
+            adapterModule: "teo-db-adapter-waterline",
+            waterlineAdapters: {
+                "default": require("sails-disk"),
+                disk: require("sails-disk")
+                //mysql: "sails-mysql"
             },
-            // Connections Config
-            // Setup connections using the named adapter configs
             connections: {
                 myLocalDisk: {
                     adapter: "disk"
-                },
-                myLocalMySql: {
-                    adapter: "mysql",
-                    host: "localhost",
-                    database: "foobar"
-                }
+                }/*,
+                 myLocalMySql: {
+                 adapter: "mysql",
+                 host: "localhost",
+                 database: "foobar"
+                 }*/
             }
         }
     },
@@ -100,7 +97,7 @@ module.exports = {
     }
 };
 ```
-### Serving Of Static Files
+### Serving Of The Static Files
 Teo.JS will handle static files for you. So, there is no need to add any special middleware for this.
 
 Place your static files, such as CSS, JavaScript files, images etc. inside _public/_ directory. 
