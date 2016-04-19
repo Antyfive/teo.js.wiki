@@ -1,4 +1,6 @@
 # Modules
+Take a look at module **example** [here](https://github.com/Antyfive/teo-demo-app/tree/master/apps/demo/modules/index).
+
 By default, all modules should be placed inside _modules/_ directory.
 
 However, you can change this parameter in the app's configuration file. Just set in your configuration file `modulesDirName` property. 
