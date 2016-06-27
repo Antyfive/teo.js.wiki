@@ -1,5 +1,8 @@
 In this section we will go through main concepts how to build your application using Teo.JS.
 
+## Application Example
+You can take a look at the example of application [here](https://github.com/Antyfive/teo-demo-app).
+
 ## Application Structure
 ```
 apps/-|
