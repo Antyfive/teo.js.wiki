@@ -1,1 +1,1 @@
-![Request Scheme](http://teologov.me/public/img/teo_js/Teo_JS_request_handling.png)
+![Request Scheme](http://teologov.me/public/img/teo_js/Teo_JS_request_handling.png?1)
