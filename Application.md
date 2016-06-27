@@ -106,3 +106,11 @@ Place your static files, such as CSS, JavaScript files, images etc. inside _publ
 Path to static files is relative, and starts from _/public_.
 
 E.g. `http://localhost:3000/public/myFolder/something`.
+
+## API
+### start()
+Starts the application. Initialise server, connect to DB if it's enabled in the config.
+### restart()
+Restarts the application. Restart server connection with reconnect to DB if it's connected.
+### stop()
+Stops the application. Closes DB connection, if available, and the server.
