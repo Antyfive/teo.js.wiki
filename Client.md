@@ -10,4 +10,4 @@ It extends `http.IncomingMessage`(req), and `http.ServerResponse`(res) objects w
 The next step is to try to dispatch the request. It will try to find the request handler, and run it if it was found. 
 Otherwise, if there is no registered handler, client will try to handle it as a request to the static resource. 
 
-Finally, if there is no a static resource by request url, it will respond with `404` code.
+Finally, if there is no a static resource by a requested url, it will respond with `404` code.
