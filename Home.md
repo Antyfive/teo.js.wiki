@@ -10,3 +10,4 @@ However, Teo.js won't work on Node.JS < v.5.
 # Documentation Pages
 * [Application](https://github.com/Antyfive/teo.js/wiki/Application)
 * [Modules](https://github.com/Antyfive/teo.js/wiki/Modules)
+* [Client](https://github.com/Antyfive/teo.js/wiki/Client)
