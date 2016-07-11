@@ -16,3 +16,12 @@ A value of a `content-type` header.
 
 ## query :: String
 A parsed URL object query value.
+
+## params :: Object
+Contains a parsed route parameters object from the request url.
+For instance, in your controller, you have registered a handler:
+```javascript
+router.get("/users/:id", function* (req, res, next) {
+    console.log(req.params.id); // :id parameter
+});
+```
