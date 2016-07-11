@@ -29,7 +29,7 @@ router.get("/users/:id", function* (req, res, next) {
 Contains a parsed request body. It can be a parsed JSON object, if the content-type header is `"application/json"`. Or, a parsed URL query string with [querystring](https://nodejs.org/api/querystring.html#querystring_querystring_parse_str_sep_eq_options) module.
 
 ### Multipart
-All http requests with contains `multipart/form-data` header a parsed with [multiparty](https://github.com/andrewrk/node-multiparty) module.
+All http requests which contains `multipart/form-data` header a parsed with [multiparty](https://github.com/andrewrk/node-multiparty) module.
 
 As per `multiparty` documentation, ReqContext object in this case will have additional properties.
 ## fields :: Object
