@@ -1,0 +1,18 @@
+Teo.JS **ReqContext** object is an extended http.IncomingMessage (**req**) object, which is received as a first argument of the route handler.
+
+It parses a request body, as well as multipart requests. You shouldn't call any API method for it. Everything is done under the hood. The only thing you should to is to send with your request a valid HTTP header.
+
+ReqContext also provides a set of custom object properties, which contains a parsed url, request content type etc.
+
+## API
+## parsedUrl :: Object
+A fully parsed URL object. See [url module](https://nodejs.org/api/url.html#url_url_parse_urlstring_parsequerystring_slashesdenotehost) for details.
+
+## pathname :: String
+A pathname extracted from the parsed URL object.
+
+## contentType :: String
+A value of a `content-type` header.
+
+## query :: String
+A parsed URL object query value.
