@@ -25,3 +25,5 @@ router.get("/users/:id", function* (req, res, next) {
     console.log(req.params.id); // :id parameter
 });
 ```
+## body :: Object
+Contains a parsed request body. It can be a parsed JSON object, if the content-type header is "application/json". Or, a parsed URL query string with [querystring](https://nodejs.org/api/querystring.html#querystring_querystring_parse_str_sep_eq_options) module.
