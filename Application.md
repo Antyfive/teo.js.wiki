@@ -114,3 +114,5 @@ Starts the application. Initialise server, connect to DB if it's enabled in the 
 Restarts the application. Restart server connection with reconnect to DB if it's connected.
 ### stop()
 Stops the application. Closes DB connection, if available, and the server.
+### shutdown()
+Stops the application, and ends the process.
