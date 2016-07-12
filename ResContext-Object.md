@@ -9,6 +9,15 @@ It understands different order of arguments. It sets for you a correct `Content-
 
 #### Supported order of arguments
 
-##### res.send(body|*) 
+### res.send(body::*) 
 Accepts body as a first argument. It can be a string, object, buffer, stream.
 In case of object, it will set an `application/json` header, and will respond with a json object.
+
+### res.send(statusCode::Number)
+Responds with a provided status code. Response body will be set automatically based on a given code. I.e. "OK" for 200 code etc.
+
+### res.send(statusCode::Number, body::*)
+Responds with a provided status code, and body.
+
+### res.send(statusCode::Number, body::*, contentType::String)
+Responds with a provided status code, and body. Also sets a `Content-Type` header. There is no need to pass full content type string. E.g. you can just pass `"json"`, and it will match a correct content type name based on this.
