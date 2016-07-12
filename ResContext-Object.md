@@ -1,0 +1,1 @@
+Teo.JS ResContext object is an extended http.ServerResponse (res) object, which is received as a second argument of the route handler.
