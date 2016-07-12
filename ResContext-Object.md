@@ -34,13 +34,11 @@ It can be detected in next ways:
 #### Default response format using `res.send`
 
 ```javascript
-// res.send({myVal: "1"}) // it will be sent in next format:
+// res.send({myVal: "1"}) // it will be sent as a JSON in next format:
 {
-    code: code,     // response code
-    data: {         // response object
-        myVal: "1"
-    },
-    message: "string" // response message, based on http.STATUS_CODES object
+    code: 200,                   // response code
+    data: "{"myVal":1}",         // response body
+    message: "OK"            // response message, based on http.STATUS_CODES object
 }
 ```
 #### Sending an error with `res.send`
