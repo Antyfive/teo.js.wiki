@@ -1,7 +1,7 @@
 Teo.JS **ResContext** object is an extended http.ServerResponse (res) object, which is received as a second argument of the route handler.
 
 ## API
-### json(body|*)
+### json(body::*)
 Sends a stringified object with correct content type
 ### send()
 res.rend method is a multipurpose method for sending the response.
