@@ -21,3 +21,12 @@ Responds with a provided status code, and body.
 
 ### res.send(statusCode::Number, body::*, contentType::String)
 Responds with a provided status code, and body. Also sets a `Content-Type` header. There is no need to pass full content type string. E.g. you can just pass `"json"`, and it will match a correct content type name based on this.
+
+### How Content-Type is set inside res.send method?
+
+It can be detected in next ways:
+
+* Based on `Accept` header from request.
+* Based on the extension from the url. I.e. `/my/action.json` extension will be parsed as `json`, and then MIME type will be set to `application/json` automatically.
+* If an object was passed to `res.send` method, then `application/json` will be set.
+* Otherwise, if `MIME` type is not found, content-type header will be set to `application/octet-stream` as a default.
