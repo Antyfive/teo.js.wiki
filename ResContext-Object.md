@@ -30,3 +30,24 @@ It can be detected in next ways:
 * Based on the extension from the url. I.e. `/my/action.json` extension will be parsed as `json`, and then MIME type will be set to `application/json` automatically.
 * If an object was passed to `res.send` method, then `application/json` will be set.
 * Otherwise, if `MIME` type is not found, content-type header will be set to `application/octet-stream` as a default.
+
+#### Default response format using `res.send`
+
+```javascript
+// res.send({myVal: "1"}) // it will be sent in next format:
+{
+    code: code,     // response code
+    data: {         // response object
+        myVal: "1"
+    },
+    message: "string" // response message, based on http.STATUS_CODES object
+}
+```
+#### Sending an error with `res.send`
+```javascript
+res.send(500, "My custom error message");
+```
+Send only a response code. Response body will be matched from `http.STATUS_CODES` object.
+```javascript
+res.send(500);
+```
