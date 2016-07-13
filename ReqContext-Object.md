@@ -15,7 +15,15 @@ A pathname extracted from the parsed URL object.
 A value of a `content-type` header.
 
 ## query :: String
-A parsed URL object query value.
+An object with parsed GET parameters
+`http://localhost:3100/?myParam=1&myParam2=2`
+Will parse it to `req.query` object:
+```javascript
+{
+    "myParam": "1",
+    "myParam2": "2"
+}
+```
 
 ## params :: Object
 Contains a parsed route parameters object from the request url.
