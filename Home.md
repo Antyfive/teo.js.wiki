@@ -10,3 +10,4 @@ However, Teo.js won't work on Node.JS < v.5.
 * [Modules](https://github.com/Antyfive/teo.js/wiki/Modules)
 * [Client](https://github.com/Antyfive/teo.js/wiki/Client)
 * [Req Context Object](https://github.com/Antyfive/teo.js/wiki/ReqContext-Object)
+* [Res Context Object](https://github.com/Antyfive/teo.js/wiki/ResContext-Object)
