@@ -7,7 +7,7 @@ Teo.JS supports extensions out of the box. Regarding Teo.JS, an extension can be
 
 ## Extension Types
 
-Teo.JS supports two types of extensions: a separate NPM modules, and local extensions.
+Teo.JS supports two types of extensions: a **separate** NPM modules, and **local** extensions.
 
 ### Use an NPM module as extension
 In case you have installed a Teo.JS extension as a separate NPM package, you should update your app's config to start using it.
