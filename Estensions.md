@@ -77,3 +77,5 @@ module.exports = {
 };
 ```
 `appContext` here is an app's API, so you have access to middleware API, database API, modules API, etc.
+
+All extensions will be executed when you **start** the application **before** the server is started.
