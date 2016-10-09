@@ -1,8 +1,8 @@
 # Welcome to Teo.JS wiki!
 
-Teo.JS is a RESTful HMVC Node.js web framework. It was build completely with **ECMAScript 2015**, and was designed to fulfil developer's needs. It allows to create webapps with different levels of complexity.
+Teo.JS is a RESTful HMVC Node.js web framework. It was built completely with **ECMAScript 2015**, and was designed to fulfil developer's needs. It allows creating web apps with different levels of complexity.
 
-However, Teo.js won't work on Node.JS < v.5.
+However, Teo.js won't work on Node.JS < v5.
 
 ***
 # Documentation Pages
