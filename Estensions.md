@@ -26,7 +26,7 @@ Here is example of the configuration in your app's config file:
 ```
 `config` is not required parameter. If `config` was set, it will be passed as a second argument of your `extension()` function.
 
-### Use your own, not in NPM local extension
+### Usage of your own, not in NPM local extension
 Imagine you've written your own extension, and you would like to keep it locally in your app. Teo.JS can work with local extensions as well.
 
 In this case, your extension should be maintained in a separate folder inside your **application folder**.
