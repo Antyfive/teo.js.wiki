@@ -1,4 +1,4 @@
-In this section we will go through main concepts how to build your application using Teo.JS.
+In this section, we will go through main concepts how to build your application using Teo.JS.
 
 ## Application Example
 You can take a look at the example of application [here](https://github.com/Antyfive/teo-demo-app).
@@ -25,14 +25,14 @@ app.js
 Teo.JS is built with **HMVC** pattern in mind. Each module has it's own, local MVC representation.
 
 ## App Design In Details
-Let's take a detailed look with simple code snippets.
+Let's take a detailed look at simple code snippets.
 ### Config
 Place your config files inside _config/_ directory.
 
-Teo.JS configs are built on the top of [node-config](https://github.com/lorenwest/node-config) module! Feel free to create  your own configuration files for different environments.
+Teo.JS configs are built on the top of [node-config](https://github.com/lorenwest/node-config) module! Feel free to create  your configuration files for different environments.
 
 ##### Config Example
-Basically, all available options are listed in this example:
+All available options are listed in this example:
 ```javascript
 module.exports = {
     protocol: "http",
@@ -102,8 +102,8 @@ module.exports = {
 ### Serving Of The Static Files
 Teo.JS will handle static files for you. So, there is no need to add any special middleware for this.
 
-Place your static files, such as CSS, JavaScript files, images etc. inside _public/_ directory. 
-Path to static files is relative, and starts from _/public_.
+Place your static files, such as CSS, JavaScript files, images, etc. inside _public/_ directory. 
+A path to static files is relative and starts from _/public_.
 
 E.g. `http://localhost:3000/public/myFolder/something`.
 
@@ -111,7 +111,7 @@ E.g. `http://localhost:3000/public/myFolder/something`.
 ### start()
 Starts the application. Initialise server, connect to DB if it's enabled in the config.
 ### restart()
-Restarts the application. Restart server connection with reconnect to DB if it's connected.
+Restarts the application. Restart server connection with reconnecting to DB if it's connected.
 ### stop()
 Stops the application. Closes DB connection, if available, and the server.
 ### shutdown()
