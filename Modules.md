@@ -1,7 +1,7 @@
 # Modules
 Take a look at module **example** [here](https://github.com/Antyfive/teo-demo-app/tree/master/apps/demo/modules/index).
 
-By default, all modules should be placed inside _modules/_ directory.
+By default, all modules should be placed inside the _modules/_ directory.
 
 However, you can change this parameter in the app's configuration file. Just set in your configuration file `modulesDirName` property. 
 
@@ -9,9 +9,9 @@ E.g. `modulesDirName: "myModules"`.
 
 ## Module description
 Teo.JS has built-in *HMVC* support. Modules will be mounted and run automatically on the application start.
-Each module will have it's own URL prefix. So you don't need to care about special, and unique URL namespace.
+Each module will have its URL prefix. So you don't need to care about special, and unique URL namespace.
 
-Imagine, that you have a module, which name is _users_. In this case it will have _**users/**_ namespace. 
+Imagine, that you have a module, which name is _users_. In this case, it will have _**users/**_ namespace. 
 All your routes will be available through this namespace. E.g. _http://localhost:3000/users/_.
 
 ## Module file structure
@@ -26,7 +26,7 @@ All your routes will be available through this namespace. E.g. _http://localhost
 ```
 ##### index.js
 Index file is an entry point to your module.
-Basically, it's used for handling of some specific logic, which can be added as a middleware.
+It's used for handling of some specific logic, which can be added as a middleware.
 ```javascript
 module.exports = function(client, db) {
     logger.log("users module has been mounted");
