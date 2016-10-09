@@ -1,4 +1,3 @@
-# Modules
 Take a look at module **example** [here](https://github.com/Antyfive/teo-demo-app/tree/master/apps/demo/modules/index).
 
 By default, all modules should be placed inside the _modules/_ directory.
