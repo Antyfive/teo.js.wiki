@@ -32,7 +32,7 @@ Imagine you've written your own extension, and you would like to keep it locally
 In this case, your extension should be maintained in a separate folder inside your **application folder**.
 An example of application folder is [here](https://github.com/Antyfive/teo-demo-app/tree/master/apps/demo).
 
-The parameter called `localExtensionsDirPath` is responsible for a folder name, where Teo.JS will search your extension.
+The parameter called `localExtensionsDirPath` is responsible for a folder name, where Teo.JS will search for your extension.
 
 By default, it is `localExtensionsDirPath: "/extensions"`.
 
