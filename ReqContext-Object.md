@@ -2,7 +2,7 @@ Teo.JS **ReqContext** object is an extended http.IncomingMessage (**req**) objec
 
 It parses a request body, as well as multipart requests. You shouldn't call any API method for it. Everything is done under the hood. The only thing you should to is to send with your request a valid HTTP header.
 
-ReqContext also provides a set of custom object properties, which contains a parsed url, request content type etc.
+ReqContext also provides a set of custom object properties, which contains a parsed URL, request content type, etc.
 
 ## API
 ## parsedUrl :: Object
@@ -26,7 +26,7 @@ Will parse it to `req.query` object:
 ```
 
 ## params :: Object
-Contains a parsed route parameters object from the request url.
+Contains a parsed route parameters object from the request URL.
 For instance, in your controller, you have registered a handler:
 ```javascript
 router.get("/users/:id", function* (req, res, next) {
@@ -39,7 +39,7 @@ Contains a parsed request body. It can be a parsed JSON object, if the content-t
 ### Multipart
 All http requests, which contains `multipart/form-data` header a parsed with [multiparty](https://github.com/andrewrk/node-multiparty) module.
 
-As per `multiparty` documentation, ReqContext object in this case will have additional properties.
+As per `multiparty` documentation, a ReqContext object, in this case, will have additional properties.
 ## fields :: Object
 Is an object where the property names are field names and the values are arrays of field values.
 ## files :: Object
