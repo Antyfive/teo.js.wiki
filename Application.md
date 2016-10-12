@@ -36,6 +36,11 @@ All available options are listed in this example:
 ```javascript
 module.exports = {
     protocol: "http",
+    // in case of https, you should provide additional config for key and cert
+    server: {
+        keyPath: "",
+        certPath: ""
+    },
     host: "localhost",
     port: 3000,
     //coreAppEnabled: false,  // core app for administrator purposes (in future)
