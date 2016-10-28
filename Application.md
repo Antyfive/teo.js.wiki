@@ -6,19 +6,30 @@ You can take a look at the example of application [here](https://github.com/Anty
 ## Application Structure
 ```
 apps/-|
-      | app_name_dir/  |
-                       | config/
-                       | public/
-                       | modules/
-                                |
-                                | users/
-                                       |
-                                       | controllers/
-                                       | models/
-                                       | templates/
-                                       | index.js
-                                       | router.js
-                       | app.js // additional app.js for your some specific logic
+      |____demo
+           | |____app.js
+           | |____config
+           | | |____default.js
+           | | |____development.js
+           | | |____production.js
+           | |____modules
+           | | |____index
+           | | | |____index.js
+           | | | |____models
+           | | | | |____visitsModel.js
+           | | | |____router.js
+           | | | |____templates
+           | | | | |____index.tpl
+           | |____public
+           | | |____css
+           | | | |____bootstrap.min.css
+           | | | |____sticky-footer-navbar.css
+           | | |____js
+           | | | |____bootstrap.min.js
+           | |____templates
+           | | |____footer.tpl
+           | | |____layout.tpl
+           | | |____menu.tpl
 node_modules/
 app.js
 ```
