@@ -4,6 +4,9 @@ Teo.JS supports extensions out of the box. Regarding Teo.JS, an extension can be
 * [teo-powered-by-extension](https://github.com/Antyfive/teo-powered-by-extension)
 * [teo-html-compressor-extension](https://github.com/Antyfive/teo-html-compressor-extension)
 * [teo-streamer-extension](https://github.com/Antyfive/teo-streamer-extension)
+* [teo-cookie-session-extension](https://github.com/Antyfive/teo-cookie-session-extension)
+* [teo-helmet-extension](https://github.com/Antyfive/teo-helmet-extension)
+* [teo-cookies-extension](https://github.com/Antyfive/teo-cookies-extension)
 
 ## Extension Types
 
