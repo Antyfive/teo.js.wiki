@@ -13,13 +13,13 @@ It understands the different order of arguments. It sets for you a correct `Cont
 Accepts body as a first argument. It can be a string, object, buffer, stream.
 In the case of an object, it will set an `application/json` header and will respond with a JSON object.
 
-### res.send(statusCode::Number)
+### res.send(statusCode::Integer)
 Responds with a provided status code. The response body will be set automatically based on a given code. I.e. "OK" for 200 code etc.
 
-### res.send(statusCode::Number, body::*)
+### res.send(statusCode::Integer, body::*)
 Responds with a provided status code, and body.
 
-### res.send(statusCode::Number, body::*, contentType::String)
+### res.send(statusCode::Integer, body::*, contentType::String)
 Responds with a provided status code, and body. Also, sets a `Content-Type` header. There is no need to pass full content type string. E.g. you can just pass `"json"`, and it will match a correct content type name based on this.
 
 ### How Content-Type is set inside res.send method?
